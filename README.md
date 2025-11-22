@@ -1,6 +1,6 @@
-# Anya (Slack)
+# Slack Bot Channel Joiner
 
-A customisable Slack bot that I might. Completely unrelated to the repository with the same name that holds the code for my Discord bot.
+A customisable Slack bot to handle join requests for private channels on your Slack workspace.
 
 This is designed to be easily forkable and customisable for your own App in your own workspace.
 
